@@ -154,14 +154,12 @@ with st.expander("🎥 ¿Cómo utilizar Conóceme?", expanded=False):
     st.markdown("""
     ### ¡Bienvenido a Conóceme! 🎉
 
-    Aprende cómo utilizar nuestra aplicación
-    y descubre cómo participar en los retos,
-    crear grupos y compartir con tus amigos.
+    Aprende cómo utilizar nuestra aplicación y disfruta de momentos divertidos jugando en familia y con amigos.
 
     Mira el siguiente video explicativo:
     """)
 
-    st.video("https://www.youtube.com/shorts/koWz03tPHuA")
+    st.video("https://youtu.be/WBKPu1qv50c?si=2_7fFTa_eYtoBLvP")
 
     st.info("💡 ¡Ahora estás listo para disfrutar de Conóceme!")
 
