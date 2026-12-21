@@ -145,6 +145,27 @@ menu = st.sidebar.radio(
     ]
 )
 
+# ==========================================
+# 🎥 VIDEO TUTORIAL - CONÓCEME
+# ==========================================
+
+with st.expander("🎥 ¿Cómo utilizar Conóceme?", expanded=False):
+
+    st.markdown("""
+    ### ¡Bienvenido a Conóceme! 🎉
+
+    Aprende cómo utilizar nuestra aplicación
+    y descubre cómo participar en los retos,
+    crear grupos y compartir con tus amigos.
+
+    Mira el siguiente video explicativo:
+    """)
+
+    st.video("https://youtube.com/shorts/koWz03tPHuA?si=iJKyzeLnDMFM-jt2")
+
+    st.info("💡 ¡Ahora estás listo para disfrutar de Conóceme!")
+
+
 # --------------------------------------------------
 # CREAR GRUPO
 # --------------------------------------------------
