@@ -13,8 +13,8 @@ st.markdown("""
 .stApp {
     background: linear-gradient(
         135deg,
-        #FFF8FA 0%,
-        #FFE4EC 100%
+        #FFFDF7 0%,
+        #E5F1E7 100%
     );
 }
 </style>
@@ -131,6 +131,92 @@ def comparar_respuestas(
 
     return False
 
+# ==========================================
+# 🎄 ANIMACIÓN NAVIDEÑA - CONÓCEME
+# ==========================================
+
+import streamlit.components.v1 as components
+
+components.html(
+    """
+    <script>
+    const doc = window.parent.document;
+
+    // Evitar repetir la animación en la misma sesión de la pestaña
+    if (!window.parent.__navidadConocemeMostrada) {
+
+        window.parent.__navidadConocemeMostrada = true;
+
+        const contenedor = doc.createElement("div");
+        contenedor.id = "lluvia-navidad-conoceme";
+
+        Object.assign(contenedor.style, {
+            position: "fixed",
+            top: "0",
+            left: "0",
+            width: "100%",
+            height: "100%",
+            pointerEvents: "none",
+            overflow: "hidden",
+            zIndex: "999999"
+        });
+
+        doc.body.appendChild(contenedor);
+
+        const elementos = ["❄️", "🎅", "☃️", "❄️", "❄️"];
+
+        for (let i = 0; i < 45; i++) {
+
+            const elemento = doc.createElement("div");
+
+            elemento.textContent =
+                elementos[Math.floor(Math.random() * elementos.length)];
+
+            const inicio = Math.random() * 100;
+            const duracion = 2 + Math.random() * 2;
+            const retraso = Math.random() * 1.5;
+
+            Object.assign(elemento.style, {
+                position: "absolute",
+                left: inicio + "%",
+                top: "-60px",
+                fontSize: (22 + Math.random() * 24) + "px",
+                animation:
+                    `caidaNavidad ${duracion}s linear ${retraso}s forwards`
+            });
+
+            contenedor.appendChild(elemento);
+        }
+
+        const estilo = doc.createElement("style");
+
+        estilo.textContent = `
+            @keyframes caidaNavidad {
+                0% {
+                    transform: translateY(-60px) rotate(0deg);
+                    opacity: 1;
+                }
+
+                100% {
+                    transform: translateY(110vh) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+
+        doc.head.appendChild(estilo);
+
+        // Eliminar toda la animación después de 5 segundos
+        setTimeout(() => {
+            contenedor.remove();
+            estilo.remove();
+        }, 5000);
+    }
+    </script>
+    """,
+    height=0
+)
+
 st.title("🎁 ¿Qué tan bien me conoces?")
 
 menu = st.sidebar.radio(
@@ -159,7 +245,7 @@ with st.expander("🎥 ¿Cómo utilizar Conóceme?", expanded=False):
     Mira el siguiente video explicativo:
     """)
 
-    st.video("https://youtu.be/WBKPu1qv50c?si=2_7fFTa_eYtoBLvP")
+    st.video("https://www.youtube.com/watch?v=cLgAxsdz2eE")
 
     st.info("💡 ¡Ahora estás listo para disfrutar de Conóceme!")
 

@@ -1,16 +1,16 @@
 [theme]
 
-# Color principal para botones y elementos activos
-primaryColor="#FF4B8B"
+# 🎄 Rojo navideño para botones
+primaryColor="#C62828"
 
-# Fondo principal
-backgroundColor="#FFF8FA"
+# ❄️ Blanco nieve para el fondo principal
+backgroundColor="#FFFDF7"
 
-# Fondo de paneles laterales
-secondaryBackgroundColor="#FFE4EC"
+# 🌲 Verde navideño suave para paneles laterales
+secondaryBackgroundColor="#E5F1E7"
 
-# Color del texto
-textColor="#2D3748"
+# Texto verde oscuro
+textColor="#244A35"
 
 # Fuente
 font="sans serif"
