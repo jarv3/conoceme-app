@@ -245,7 +245,7 @@ with st.expander("🎥 ¿Cómo utilizar Conóceme?", expanded=False):
     Mira el siguiente video explicativo:
     """)
 
-    st.video("https://www.youtube.com/watch?v=cLgAxsdz2eE")
+    st.video("https://youtube.com/watch?v=Lfir9uGZJxU?si=8yYczu3SWyAlRQ4U")
 
     st.info("💡 ¡Ahora estás listo para disfrutar de Conóceme!")
 
